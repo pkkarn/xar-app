@@ -1,0 +1,29 @@
+{
+    "project_info": {
+        "project_number": "836074333084",
+        "project_id": "x-ar-f65bb",
+        "storage_bucket": "x-ar-f65bb.firebasestorage.app"
+    },
+    "client": [
+        {
+            "client_info": {
+                "mobilesdk_app_id": "1:836074333084:android:31c57c4d7acc8392591e59",
+                "android_client_info": {
+                    "package_name": "com.xar"
+                }
+            },
+            "oauth_client": [],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyDwncygd60QgsReyHUGaYAkGGEFy3_dBcY"
+                }
+            ],
+            "services": {
+                "appinvite_service": {
+                    "other_platform_oauth_client": []
+                }
+            }
+        }
+    ],
+    "configuration_version": "1"
+}
